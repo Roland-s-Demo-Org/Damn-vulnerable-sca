@@ -7,7 +7,7 @@
 	<parent>
 		<groupId>org.springframework.boot</groupId>
 		<artifactId>spring-boot-starter-parent</artifactId>
-		<version>2.1.13.RELEASE</version>
+		<version>4.0.7</version>
 		<relativePath />
 	</parent>
 
@@ -22,8 +22,15 @@
 	<properties>
 		<project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
 		<project.reporting.outputEncoding>UTF-8</project.reporting.outputEncoding>
-		<maven.compiler.source>1.8</maven.compiler.source>
-		<maven.compiler.target>1.8</maven.compiler.target>
+		<maven.compiler.source>17</maven.compiler.source>
+		<maven.compiler.target>17</maven.compiler.target>
+		<log4j2.version>2.25.5</log4j2.version>
+		<jackson-bom.version>3.1.8</jackson-bom.version>
+		<jackson-2-bom.version>2.21.8</jackson-2-bom.version>
+		<spring-framework.version>7.0.9</spring-framework.version>
+		<tomcat.version>11.0.27</tomcat.version>
+		<spring-data-bom.version>2025.1.9</spring-data-bom.version>
+		<spring-hateoas.version>3.0.7</spring-hateoas.version>
 	</properties>
 
 	<dependencies>
@@ -139,7 +146,6 @@
 		<dependency>
 			<groupId>com.fasterxml.jackson.dataformat</groupId>
 			<artifactId>jackson-dataformat-yaml</artifactId>
-			<version>2.9.10</version>
 		</dependency>
 
 		<!-- Test deps -->
